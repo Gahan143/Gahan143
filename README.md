@@ -1,34 +1,19 @@
-<h1 align="center">Hi, I'm Gahan Chaulagain 👋</h1> <h3 align="center">AI Engineer & Full-Stack Developer | Building LLMs from scratch, RAG pipelines, and MERN apps</h3> <p align="center"> 7th Semester, B.E. Computer Engineering @ Kantipur Engineering College (affiliated with Tribhuvan University) </p> <p align="center"> <a href="https://linkedin.com/in/gahan-chaulagain"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://instagram.com/gahanvisuals"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a> </p>
-🧠 About Me
+## नमस्ते, I’m Gahan.
 
-I'm an AI Engineer and full-stack developer focused on building practical, real-world AI systems — from training language models from scratch to shipping production RAG pipelines and full MERN applications. I care most about applying AI to underserved problems, like low-resource languages and education, rather than just wrapping existing APIs.
+My team and I are building **NyayaLM**, a Nepali–English language model for Nepal’s laws. I work on the data, including a collection of articles about everyday questions like how to register a company or apply for a passport.
 
-Currently building NyayaLM — a bilingual (Nepali-English) legal foundation language model trained from scratch for Nepal, as my major project.
+### Does a full stop count as Nepali?
 
-🛠️ Skills
+[![Language tags for 868 articles. The crawler tagged 815 as English and 53 as Nepali–English. The ring marks article 189.](./corpus.png)](https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus)
 
-AI / ML
+The circled dot is **article 189**, a business visa guide in English and Bengali. My crawler tagged it as Nepali–English. It found 82 characters in the Devanagari block, all copies of the same full stop, `।`. Bengali uses that mark too.
 
-LLM pretraining from scratch (custom tokenizers, decoder-only Transformers, GQA, RoPE, RMSNorm, SwiGLU)
-Fine-tuning & instruction tuning (SFT, LoRA)
-Retrieval-Augmented Generation (RAG) pipelines
-Classical ML: supervised, unsupervised, and reinforcement learning
-Python (PyTorch, Hugging Face transformers/datasets)
+You can catch this one by looking for letters. Telling Nepali from Hindi is a harder problem.
 
-Full-Stack Development
+[Run the Python check](https://github.com/Gahan143/Gahan143/blob/main/check_labels.py) · [Read the crawler](https://github.com/Gahan143/Nepali_law_articles_corpus) · [Explore the dataset](https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus)
 
-MERN stack (MongoDB, Express, React, Node.js)
-End-to-end product development — from idea to deployed, user-facing product
-🚀 Featured Projects
+### Other work
 
-NyayaLM — Nepal Legal Foundation Model Bilingual (Nepali-English) legal LLM built from scratch for Nepal — custom tokenizer, 0.6B-parameter decoder-only Transformer, legal instruction-tuning dataset, and a purpose-built benchmark for Nepalese law. This repo covers the automated legal/government education corpus pipeline (crawling, cleaning, and dataset packaging).
+I co-founded [WriteOnAI Labs](https://writeonai.com), [Eskycode](https://eskycode.com) and [TapToLink](https://taptolink.me). On the education side, I’ve worked on **ShikshaAI**, a chatbot that answers students’ questions using Nepal’s school textbooks for grades 8–12.
 
-ShikshaAI An educational chatbot embedded inside a school management system, built with a RAG + fine-tuning pipeline trained on Nepal's national curriculum textbooks (grades 8–12), giving syllabus-grounded answers to students.
-
-writeonai.com — Senior Developer & Co-founder eskycode.com — Senior Developer & Co-founder taptolink.me — Senior Developer & Co-founder RB Engineering — full website build
-
-📊 GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Gahan143&show_icons=true&theme=default" alt="Gahan's GitHub stats" /> </p>
-📫 Reach Me
-LinkedIn: gahan-chaulagain
-Instagram (photography/visuals): @gahanvisuals
+I also built a site for [a bus workshop in Pokhara](https://gahan-rb.vercel.app). Away from the keyboard, [I take photos](https://www.instagram.com/gahanvisuals/).
