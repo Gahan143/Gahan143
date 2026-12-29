@@ -21,4 +21,4 @@ I collected [legal explainers from 11 websites](https://github.com/Gahan143/Nepa
 
 I co-founded [WriteOnAI Labs](https://writeonai.com), [Eskycode](https://eskycode.com) and [TapToLink](https://taptolink.me). I’ve also worked on **ShikshaAI**, which answers students’ questions using Nepal’s school textbooks for grades 8–12.
 
-I built the website for [RB Engineering](https://gahan-rb.vercel.app), a workshop in Pokhara that builds and restores buses. Outside of engineering, I share my photographs at [@gahanvisuals](https://www.instagram.com/gahanvisuals/).
+I built the website for [RB Engineering](https://www.rbengineering.com.np), a workshop in Pokhara that builds and restores buses. Outside of engineering, I share my photographs at [@gahanvisuals](https://www.instagram.com/gahanvisuals/).
